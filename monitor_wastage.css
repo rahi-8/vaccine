@@ -1,0 +1,257 @@
+/* ====== General Styles ====== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* ====== Navbar ====== */
+.top-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2563eb;
+  color: #fff;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.user-info {
+  font-size: 0.95rem;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-menu li a:hover {
+  color: #ffd166;
+}
+
+.nav-menu li.active a {
+  color: #ffd166;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* ====== Main Content ====== */
+.main-content {
+  padding: 20px;
+}
+
+.main-content header h1 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+/* ====== Filter Section ====== */
+.filter-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.filter-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.filter-item label {
+  font-weight: 500;
+}
+
+.filter-item select,
+.filter-item input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+.filter-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  align-self: flex-end;
+}
+
+.filter-btn:hover {
+  background: #1e40af;
+}
+
+/* ====== Search Section ====== */
+.search-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.search-section input {
+  width: 60%;
+  max-width: 500px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* ====== Wastage Table ====== */
+.wastage-table {
+  overflow-x: auto;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+thead {
+  background: #2563eb;
+  color: #fff;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f1f5ff;
+}
+
+/* Action Buttons */
+.action-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #fff;
+  margin: 2px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.edit {
+  background: #f59e0b;
+}
+
+.delete {
+  background: #ef4444;
+}
+
+.action-btn:hover {
+  opacity: 0.8;
+}
+
+/* ====== Responsive Design ====== */
+@media (max-width: 900px) {
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    background: #2563eb;
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .nav-menu.show {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .user-info {
+    display: none;
+  }
+
+  .filter-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .filter-item select,
+  .filter-item input {
+    width: 90%;
+  }
+
+  .filter-btn {
+    width: 90%;
+    align-self: center;
+  }
+
+  .search-section input {
+    width: 90%;
+  }
+
+  th, td {
+    padding: 10px 5px;
+    font-size: 0.9rem;
+  }
+
+  .action-btn {
+    font-size: 0.8rem;
+    padding: 5px 8px;
+  }
+}
+
+@media (max-width: 500px) {
+  .logo {
+    font-size: 1.1rem;
+  }
+
+  .main-content header h1 {
+    font-size: 1.2rem;
+  }
+
+  table {
+    font-size: 0.85rem;
+  }
+
+  .filter-item label {
+    font-size: 0.9rem;
+  }
+}
