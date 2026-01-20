@@ -1,5 +1,5 @@
 <?php
-// download-card.php - শুধু Card Show করবে + Download/Print Options
+// download-card.php 
 session_start();
 
 // Check if session data exists
