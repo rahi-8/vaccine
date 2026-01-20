@@ -1,5 +1,5 @@
 <?php
-// download-process.php - Database থেকে Data Verify করে Download করাবে
+// download-process.php 
 session_start();
 require_once 'config.php';
 
