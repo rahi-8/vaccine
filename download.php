@@ -1,5 +1,5 @@
 <?php
-// download.php - Session Data Check সহ
+// download.php 
 session_start();
 
 // Check if session data exists
@@ -125,7 +125,7 @@ $registration_id = $data['registration_id'];
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Download Vaccine Card - <?php echo $reg_no; ?></title>
     <style>
-        /* আপনার আগের complete CSS এখানে থাকবে */
+        
         * {
             box-sizing: border-box;
             margin: 0;
@@ -152,16 +152,11 @@ $registration_id = $data['registration_id'];
             text-align: center;
         }
 
-        /* বাকি CSS আপনার আগের মতোই থাকবে */
-        /* ... */
     </style>
 </head>
 <body>
     <div class="download-container">
-        <!-- আপনার vaccine card HTML এখানে থাকবে -->
-        
         <div class="vaccine-card" id="vaccineCard">
-            <!-- Card content -->
         </div>
 
         <div class="download-buttons">
